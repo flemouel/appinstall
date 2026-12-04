@@ -108,6 +108,8 @@ brew 'fuego'
 brew 'leela-zero'
 brew 'katago'
 cask 'sabaki'
+brew 'stockfish'
+cask 'banksiagui' # en-croissant prefered
 cask 'epic-games'
 
 # Security/Network
