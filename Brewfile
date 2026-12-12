@@ -264,8 +264,10 @@ brew 'groovy'
 brew 'scala'
 brew 'node'
 brew 'python'
+brew 'pycodestyle'
 brew 'kotlin'
 brew 'ruby-build'
+brew 'rubocop'
 brew 'R'
 
 # Web Applications
