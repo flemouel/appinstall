@@ -234,6 +234,7 @@ brew 'ant'
 brew 'maven'
 brew 'gradle'
 brew 'cmake'
+brew 'mise'
 
 # Dev
 cask 'dash'
