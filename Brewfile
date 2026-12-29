@@ -138,7 +138,7 @@ cask 'nperf'
 # Editors, IDE
 cask 'atom'
 cask 'visual-studio-code'
-cask 'intellij-idea-ce'
+cask 'intellij-idea'
 cask 'sourcetree'
 cask 'android-studio'
 
