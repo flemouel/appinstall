@@ -147,7 +147,7 @@ brew 'golangci-lint'
 # Application Management
 cask 'appcleaner'
 cask 'teamviewer'
-cask 'disk-inventory-x'
+cask 'grandperspective'
 cask 'onyx'
 cask 'microsoft-auto-update'
 
