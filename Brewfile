@@ -135,7 +135,6 @@ cask 'cyberduck'
 cask 'nperf'
 
 # Editors, IDE
-cask 'atom'
 cask 'visual-studio-code'
 cask 'intellij-idea'
 cask 'sourcetree'
