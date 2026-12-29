@@ -48,7 +48,6 @@ brew 'graphviz'
 cask 'drawio'
 cask 'obsidian'
 cask 'openboard'
-cask 'geogebra'
 brew 'pygments' #latex
 
 # Image
